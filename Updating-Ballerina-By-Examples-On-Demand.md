@@ -1,6 +1,6 @@
 Updating the [Ballerina By Examples](https://ballerina.io/learn/by-example/introduction/) could be done against the Nightly PR builds. 
 
-The sections below provide the instructions to do this by simply running the [Create PR for new Swan Lake BBEs pages on demand] (https://github.com/ballerina-platform/ballerina-dev-website/actions/workflows/update_ballerina_by_example_on_demand.yml) GitHub workflow.
+The sections below provide the instructions to do this by simply running the [Create PR for new Swan Lake BBEs pages on demand](https://github.com/ballerina-platform/ballerina-dev-website/actions/workflows/update_ballerina_by_example_on_demand.yml) GitHub workflow.
 
 ## Doing Your Changes
 
