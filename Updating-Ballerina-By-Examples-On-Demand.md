@@ -28,6 +28,7 @@ Click on the [`<ballerina-distribution>/gradle.properties`](https://github.com/b
 
 E.g.,
 `version=swan-lake-beta2-SNAPSHOT`
+
 `shortVersion=slbeta2`
 
 ### Running the Workflow
