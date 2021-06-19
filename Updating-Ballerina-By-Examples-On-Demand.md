@@ -1,0 +1,1 @@
+Follow the steps below to update the Ballerina By Examples by simply running a GitHub workflow.
