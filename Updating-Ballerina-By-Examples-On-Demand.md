@@ -25,3 +25,16 @@ Follow the steps below to obtain it.
 ### Obtaining the Artifact Version and Short Version
 
 Click on the [`<ballerina-distribution>/gradle.properties`](https://github.com/ballerina-platform/ballerina-distribution/tree/master/gradle.properties) file, and pick the master version (e.g., `swan-lake-beta1-SNAPSHOT`) and the short version (e.g., `slbeta1`).
+
+### Running the Workflow
+
+Follow the steps below in this `ballerina-dev-website` repo to run the respective workflow.
+
+1. In this `ballerina-dev-website` repo, click **Actions** in the top menu.
+2. Click on the **Create PR for new Swan Lake BBEs pages on demand** workflow, and click **Run workflow**.
+3. Select the Branch on which you need to update the BBE changes.
+4. Enter the **Artifact ID**, **Artifact version**, and **Artifact short version** (you obtained above).
+5. Click Run workflow. (This creates a PR to update the BBEs on the dev site.)
+6. Get the PR approved and merged.
+ 
+Once the PR build is successful, verify your changes locally.
