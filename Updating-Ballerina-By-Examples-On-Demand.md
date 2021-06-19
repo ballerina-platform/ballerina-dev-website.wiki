@@ -20,7 +20,7 @@ Follow the steps below to obtain it.
    >**Tip:** This will be indicated by a green color tick.
 3. Scroll down and right-click on the `BALLERINA.zip` file, and click **Copy Link**.
 4. Get the last element (the integer code) from the appended URL, which is the **Artifact ID**.
-   (E.g., The artifact ID of https://github.com/ballerina-platform/ballerina-distribution/suites/2891309717/artifacts/64739040 is **64739040**.)
+   (E.g., The artifact ID of https://github.com/ballerina-platform/ballerina-distribution/suites/2891309717/artifacts/64739040 is `64739040`.)
 
 ### Obtaining the Artifact Version and Short Version
 
