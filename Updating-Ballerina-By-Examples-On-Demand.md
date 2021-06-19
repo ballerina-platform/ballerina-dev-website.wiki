@@ -24,4 +24,4 @@ Follow the steps below to obtain it.
 
 ### Obtaining the Artifact Version and Short Version
 
-In the [`<ballerina-distribution>` repo](https://github.com/ballerina-platform/ballerina-distribution/tree/master/), click on the `gradle.properties` file, and pick the master version (e.g., `swan-lake-beta1-SNAPSHOT`) and the short version - (e.g., `slbeta1`).
+Click on the [`<ballerina-distribution>/gradle.properties`](https://github.com/ballerina-platform/ballerina-distribution/tree/master/gradle.properties) file, and pick the master version (e.g., `swan-lake-beta1-SNAPSHOT`) and the short version (e.g., `slbeta1`).
