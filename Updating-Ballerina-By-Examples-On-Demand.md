@@ -10,7 +10,17 @@ Change the source of the Ballerina by Examples on the [`<ballerina-distribution>
 
 The `Create PR for new Swan Lake BBEs pages on demand` GitHub workflow requires three input values to run it. The sections below provides the instructions to obtain them.
 
+### Obtaining the Artifact ID
 
+In the Ballerina distributions, the PR merge builds and daily builds archive the artifacts. You need to get the ID of the “Ballerina ZIP” artifact, which is appended as the last element in the URL.
 
-### Obtaining the 
+Follow the steps below to obtain it.
+
+1. In the <ballerina-distribution> repo, click **Actions**, and then click **Build**.
+2. Wait until the build of the topmost entry (which is the latest) is successful.
+   >**Tip:** This will be indicated by a green color tick.
+3. Scroll down and right-click on the `**BALLERINA.zip**` file, and click **Copy Link**.
+4. Get the last element (the integer code) from the appended URL, which is the **Artifact ID**.
+   E.g., https://github.com/ballerina-platform/ballerina-distribution/suites/2891309717/artifacts/**64739040**
+
 
