@@ -36,5 +36,7 @@ Follow the steps below in this `ballerina-dev-website` repo to run the respectiv
 4. Enter the **Artifact ID**, **Artifact version**, and **Artifact short version** (you obtained above).
 5. Click Run workflow. (This creates a PR to update the BBEs on the dev site.)
 6. Get the PR approved and merged.
+
+### Verifying Your Changes Locally
  
-Once the PR build is successful, verify your changes locally.
+After running the workflow, once the PR build is successful, it creates a PR. Check out the branch of that PR, and [build the website locally to verify your changes](https://github.com/ballerina-platform/ballerina-dev-website#readme).
