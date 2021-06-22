@@ -26,7 +26,7 @@ Follow the steps below to generate API Docs locally.
    * `export packageUser=<Your github username>`
    * `export packagePAT=<Your personal access token>`
 
-5.Extract the pack built in the `ballerina-distribution/ballerina/build/distributions` directory.
+5. Extract the pack built in the `ballerina-distribution/ballerina/build/distributions` directory.
 
 6. Double click on the `/docs/index.html` file, and verify the fix in the simulated view of the API Docs in Central.
 
