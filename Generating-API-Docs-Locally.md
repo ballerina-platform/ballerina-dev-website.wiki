@@ -11,8 +11,24 @@ Follow the steps below to generate API Docs locally.
    `./gradlew clean build publishToMavenLocal -x test -x check --no-build-cache`
 
 3. Change the appended timestamp to `SNAPSHOT` in the `gradle.properties` file in ballerina-distribution repo.
-   E.g., If you changed the `time` module, change the below:
+   
+    E.g., If you changed the `time` module, change the below.
    `stdlibTimeVersion=2.0.0-beta.1-20210528-223700-397e4d0` to
    `stdlibTimeVersion=2.0.0-beta.1-SNAPSHOT`
    Note: Make sure the version in the module’s `gradle.properties` file matches the entry you make in the `gradle.properties` file of 
    the distribution repo. Both should be the same.
+
+4. Build the distribution repo by executing the command below.
+   `./gradlew clean build -x test -x testStdlibs -x testExamples -x testDevTools --no-build-cache`
+
+   Note: If you are building the <ballerina-distribution> repo for the first time, execute the commands below:
+   `export packageUser=<Your github username>`
+   `export packagePAT=<Your personal access token>`
+
+5.Extract the pack built in the `ballerina-distribution/ballerina/build/distributions` directory.
+
+6. Double click on the `/docs/index.html` file, and verify the fix in the simulated view of the API Docs in Central.
+
+7. Verify your fixes, send the PR to the below repos and get it merged.
+   * **Standard library modules:** Respective module repo (e.g., `module-ballerina-time`)
+   * **Language library modules:** `ballerina-lang` repo
