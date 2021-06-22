@@ -34,5 +34,5 @@ Follow the steps below to generate API Docs locally.
 6. Double click on the `/docs/index.html` file, and verify your fixes in the simulated view of the API Docs in Central.
 
 7. Send the PR to the repos below, and get it merged.
-   * **Standard library modules:** Respective module repo (e.g., `module-ballerina-time`)
-   * **Language library modules:** `ballerina-lang` repo
+   * **Standard library modules:** Respective module repo (e.g., [`module-ballerina-time`](https://github.com/ballerina-platform/module-ballerina-time))
+   * **Language library modules:** [`ballerina-lang`](https://github.com/ballerina-platform/ballerina-lang) repo
