@@ -14,6 +14,7 @@ Follow the steps below to generate API Docs locally.
 3. Change the appended timestamp to `SNAPSHOT` in the `gradle.properties` file in `ballerina-distribution` repo.
    
     E.g., If you changed the `time` module, change the below.
+
    `stdlibTimeVersion=2.0.0-beta.1-20210528-223700-397e4d0` to
    `stdlibTimeVersion=2.0.0-beta.1-SNAPSHOT`
 
