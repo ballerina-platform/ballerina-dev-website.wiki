@@ -8,6 +8,7 @@ Follow the steps below to generate API Docs locally.
    * **Lang library modules:** In the `master` branch of the `ballerina-lang` repository
 
 2. Build the module/ballerina-lang repo by executing the command below.
+
    `./gradlew clean build publishToMavenLocal -x test -x check --no-build-cache`
 
 3. Change the appended timestamp to `SNAPSHOT` in the `gradle.properties` file in ballerina-distribution repo.
