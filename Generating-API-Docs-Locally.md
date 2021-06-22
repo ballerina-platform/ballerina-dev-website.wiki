@@ -11,11 +11,11 @@ Follow the steps below to generate API Docs locally.
 
    `./gradlew clean build publishToMavenLocal -x test -x check --no-build-cache`
 
-3. Change the appended timestamp to `SNAPSHOT` in the `gradle.properties` file in `ballerina-distribution` repo.
+3. Change the appended timestamp to `SNAPSHOT` in the [`gradle.properties`](https://github.com/ballerina-platform/ballerina-distribution/blob/master/gradle.properties) file in `ballerina-distribution` repo.
    
     E.g., If you changed the `time` module, change the below.
 
-   `stdlibTimeVersion=2.0.0-beta.1-20210528-223700-397e4d0` to
+   [`stdlibTimeVersion=2.0.0-beta.1-20210528-223700-397e4d0`](https://github.com/ballerina-platform/ballerina-distribution/blob/8e63054168fe987949ad0372dbdca4293739ad7f/gradle.properties#L15) to
    `stdlibTimeVersion=2.0.0-beta.1-SNAPSHOT`
 
    >**Note:** Make sure the version in the module’s `gradle.properties` file matches the entry you make in the `gradle.properties` file of 
