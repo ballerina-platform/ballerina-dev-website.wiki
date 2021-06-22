@@ -21,7 +21,7 @@ Follow the steps below to generate API Docs locally.
    >**Note:** Make sure the version in the module’s `gradle.properties` file matches the entry you make in the `gradle.properties` file of 
    the `ballerina-distribution` repo. Both should be the same.
 
-4. Build the distribution repo by executing the command below.
+4. Build the `ballerina-distribution` repo by executing the command below.
    `./gradlew clean build -x test -x testStdlibs -x testExamples -x testDevTools --no-build-cache`
 
    >**Note:** If you are building the <ballerina-distribution> repo for the first time, execute the commands below:
