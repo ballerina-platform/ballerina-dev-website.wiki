@@ -23,7 +23,7 @@ Follow the steps below to generate API Docs locally.
 
 4. Build the [`ballerina-distribution`](https://github.com/ballerina-platform/ballerina-distribution) repo by executing the command below.
 
-   `./gradlew clean build -x test -x testStdlibs -x testExamples -x testDevTools --no-build-cache`
+   `./gradlew clean build -x test -x check`
 
    >**Note:** If you are building the [`<ballerina-distribution>`](https://github.com/ballerina-platform/ballerina-distribution) repo for the first time, execute the commands below.
    * `export packageUser=<Your github username>`
