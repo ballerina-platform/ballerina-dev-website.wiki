@@ -42,7 +42,7 @@ Follow the steps below in this `ballerina-dev-website` repo to run the respectiv
 2. Click on the **Create PR for new Swan Lake BBEs pages on demand** workflow, and click **Run workflow**.
 3. Select the Branch on which you need to update the BBE changes.
 4. Enter the **Artifact ID**, **Artifact version**, and **Artifact short version** (you obtained above).
-5. Click Run workflow. (This creates a PR to update the BBEs on the dev site.)
+5. Click **Run workflow**. (This creates a PR to update the BBEs on the dev site.)
 6. Get the PR approved and merged.
 
 ## Verifying Your Changes Locally
