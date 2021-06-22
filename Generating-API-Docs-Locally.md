@@ -3,9 +3,9 @@ Follow the steps below to generate API Docs locally.
 >**Note:** The instructions below are tested for Swan Lake Beta.
 
 1. Do your change(s) in the repositories below.
-   * **Standard library modules:** In the `master` branch of the respective repository of the module (e.g., `module-ballerina-time` for the 
+   * **Standard library modules:** In the `master` branch of the respective repository of the module (e.g., [`module-ballerina-time`](https://github.com/ballerina-platform/module-ballerina-time) for the 
      `time` module) 
-   * **Lang library modules:** In the `master` branch of the `ballerina-lang` repository
+   * **Lang library modules:** In the `master` branch of the [`ballerina-lang`](https://github.com/ballerina-platform/ballerina-lang) repository
 
 2. Build the module repo or the `ballerina-lang` repo by executing the command below.
 
@@ -19,17 +19,17 @@ Follow the steps below to generate API Docs locally.
    `stdlibTimeVersion=2.0.0-beta.1-SNAPSHOT`
 
    >**Note:** Make sure the version in the module’s `gradle.properties` file matches the entry you make in the `gradle.properties` file of 
-   the `ballerina-distribution` repo. Both should be the same.
+   the [`ballerina-distribution`](https://github.com/ballerina-platform/ballerina-distribution) repo. Both should be the same.
 
-4. Build the `ballerina-distribution` repo by executing the command below.
+4. Build the [`ballerina-distribution`](https://github.com/ballerina-platform/ballerina-distribution) repo by executing the command below.
 
    `./gradlew clean build -x test -x testStdlibs -x testExamples -x testDevTools --no-build-cache`
 
-   >**Note:** If you are building the <ballerina-distribution> repo for the first time, execute the commands below.
+   >**Note:** If you are building the [`<ballerina-distribution>`](https://github.com/ballerina-platform/ballerina-distribution) repo for the first time, execute the commands below.
    * `export packageUser=<Your github username>`
    * `export packagePAT=<Your personal access token>`
 
-5. Extract the pack built in the `ballerina-distribution/ballerina/build/distributions` directory.
+5. Extract the pack built in the `<ballerina-distribution>/ballerina/build/distributions` directory.
 
 6. Double click on the `/docs/index.html` file, and verify your fixes in the simulated view of the API Docs in Central.
 
