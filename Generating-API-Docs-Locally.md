@@ -31,8 +31,8 @@ Follow the steps below to generate API Docs locally.
 
 5. Extract the pack built in the `ballerina-distribution/ballerina/build/distributions` directory.
 
-6. Double click on the `/docs/index.html` file, and verify the fix in the simulated view of the API Docs in Central.
+6. Double click on the `/docs/index.html` file, and verify your fixes in the simulated view of the API Docs in Central.
 
-7. Verify your fixes, send the PR to the repos below, and get it merged.
+7. Send the PR to the repos below, and get it merged.
    * **Standard library modules:** Respective module repo (e.g., `module-ballerina-time`)
    * **Language library modules:** `ballerina-lang` repo
