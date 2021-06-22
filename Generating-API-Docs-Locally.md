@@ -7,7 +7,7 @@ Follow the steps below to generate API Docs locally.
      `time` module) 
    * **Lang library modules:** In the `master` branch of the [`ballerina-lang`](https://github.com/ballerina-platform/ballerina-lang) repository
 
-2. Build the module repo or the `ballerina-lang` repo by executing the command below.
+2. Build the module repo or the [`ballerina-lang`](https://github.com/ballerina-platform/ballerina-lang) repo by executing the command below.
 
    `./gradlew clean build publishToMavenLocal -x test -x check --no-build-cache`
 
