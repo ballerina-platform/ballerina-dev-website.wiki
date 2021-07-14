@@ -1,5 +1,3 @@
-# Ballerina Doc Guidelines
-
 - [Ballerina Documentation Components](#ballerina-documentation-components)
 - [Ballerina By Examples Guidelines](#ballerina-by-examples-guidelines)
 - [Ballerina API Documentation Guidelines](#ballerina-api-documentation-guidelines)
@@ -210,5 +208,5 @@ After writing a Ballerina By Example, you can also run it to test and verify if 
 
 6. The examples should be self-contained. They should contain a fully working program when an example is given, such as all the imports, and a main function. The Ballerina documentation generator can later remove any redundant code segments in a post-processing operation. This is required, since this code should be runnable from the documentation website. 
 
-7. In scenarios such as error value returns, all possible error types and their scenarios should be mentioned clearly. There should not be statements such as “returns error when something goes wrong”. 
-{"mode":"full","isActive":false}
+7. In scenarios such as error value returns, all possible error types and their scenarios should be mentioned clearly. There should not be statements such as `returns error when something goes wrong`. 
+`{"mode":"full","isActive":false}`
