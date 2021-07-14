@@ -55,7 +55,7 @@ The below is a list of guidelines that must be followed when updating and adding
 
         For example,
 
-        <img src="/images/bbe-folder-structure.png" alt="BBE folder structure" width="250" height="150">
+        <img src="/img/bbe-folder-structure.png" alt="BBE folder structure" width="250" height="150">
     - `.metatags` - Contains the meta description and keywords to build SEO in the webpage. The description should be 50-160 characters long, and there should be 3-5 keywords that are comma-separated.
     
         For example,
@@ -89,13 +89,13 @@ The below is a list of guidelines that must be followed when updating and adding
 
     For example, see the  `hello_world_service.server.out` and `hello_world_service.client.out` files below of the [Hello World Service BBE](https://github.com/ballerina-platform/ballerina-distribution/tree/master/examples/hello-world-service).
 
-    <img src="/images/service-examples.png" alt="A service example" width="250" height="150">
+    <img src="/img/service-examples.png" alt="A service example" width="250" height="150">
 
     >**Note:** The `server.out` file will be displayed first on the website.
     
 9. Unless it is really required, it is not encouraged to have multiple BAL files in the same sample. In that case, each BAL file can have its own name and the `.out` file should match with the name of the `.bal` file. For example,
 
-    <img src="/images/mulitple-bal-files.png" alt="A service example" width="350" height="150">
+    <img src="/img/mulitple-bal-files.png" alt="A service example" width="350" height="150">
 
     >**Note:** The `publisher.bal` file and its `publisher.out` file will be displayed first on the website (before the subscriber files).
 
@@ -117,11 +117,11 @@ The below is a list of guidelines that must be followed when updating and adding
 
     For example, if the keywords are added with backquotes in the BAL file of the BBE as follows,
 
-    ![Code comment in BAL file](/images/bal-file-comment.png)
+    ![Code comment in BAL file](/img/bal-file-comment.png)
 
     will get highlighted in the Ballerina website as follows.
 
-    ![Comment in the BBE](/images/bbe-comment.png)
+    ![Comment in the BBE](/img/bbe-comment.png)
 
 17. Simplify error handling. Use `check` whenever possible. These examples do not need to show all possible error-handling situations. These possibilities can be shown in the actual error-handling BBEs.
 
@@ -129,17 +129,17 @@ The below is a list of guidelines that must be followed when updating and adding
 
 19. Keep the length of the code lines in BBEs to a maximum character count of 80 per line in BAL files. Else, they get wrapped and you get horizontal scroll bars in the code view in the website reducing the readibility.
 
-    <img src="/images/max-char-count.png" alt="Max character count" width="520" height="70">
+    <img src="/img/max-char-count.png" alt="Max character count" width="520" height="70">
 
 20. Add comments to the code blocks as much as possible with “//” as they are used as a mechanism to describe the code. They will be displayed in the RHS section in the Ballerina website. 
 
     For example, if a code comment is added in the BAL file of the BBE as follows,
 
-    ![Code comment in BAL file](/images/bal-file-comment.png)
+    ![Code comment in BAL file](/img/bal-file-comment.png)
 
     it will be displayed in the Ballerina website as follows.
 
-    ![Comment in the BBE](/images/bbe-comment.png)
+    ![Comment in the BBE](/img/bbe-comment.png)
 
 21. Since comments are displayed in the RHS in the website, they should be valid sentences (i.e. start with an upper case letter and end with a full stop etc.)
 
@@ -151,7 +151,7 @@ The below is a list of guidelines that must be followed when updating and adding
 
     For example, comments are significantly longer than the code line in the image below, which is not readable. 
 
-    ![Length of comments](/images/comments-length.png)
+    ![Length of comments](/img/comments-length.png)
 
 25. After any update to a BBE is done or a new BBE is added, please add Anjana Fernando (lafernando) and Praneesha as reviewers.
 
