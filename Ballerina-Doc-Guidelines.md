@@ -151,7 +151,7 @@ The below is a list of guidelines that must be followed when updating and adding
 
     For example, comments are significantly longer than the code line in the image below, which is not readable. 
 
-    ![Length of comments](https://github.com/ballerina-platform/ballerina-dev-website/tree/master/img/comments-length.png)
+    ![Length of comments](https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/comments-length.png)
 
 25. After any update to a BBE is done or a new BBE is added, please add Anjana Fernando (lafernando) and Praneesha as reviewers.
 
