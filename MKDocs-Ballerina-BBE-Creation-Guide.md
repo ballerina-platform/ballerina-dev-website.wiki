@@ -60,7 +60,7 @@ Below is the directory structure of a BBE directory (in the `ballerina-distribut
 
 ### 3.2 Sample markdown file content
 
-![BBE_md_sample](https://github.com/ballerina-platform/ballerina-dev-website/blob/dev/img/bbe-md-sample.png)
+![BBE_md_sample](/img/bbe-md-sample.png)
 
 ## Generate the HTML BBE pages from the markdown files
 
