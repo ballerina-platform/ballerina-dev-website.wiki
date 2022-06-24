@@ -66,4 +66,4 @@ Below is the directory structure of a BBE directory (in the `ballerina-distribut
 
 The `markdownConverter.js` script located at `<ballerina-dev-website-repo>/.github/scripts/bbe` is used to generate the HTML BBE pages using the markdown files.
 
-For more details about the markdown converter script, see [document](https://github.com/Ballerina-By-Examples/ballerina-dev-website/blob/bbe-generation-v2/.github/scripts/bbe/README.md).
+For more details about the markdown converter script, see [document](https://github.com/ballerina-platform/ballerina-dev-website/wiki/MKDocs-BBEs-Generation-Script).
