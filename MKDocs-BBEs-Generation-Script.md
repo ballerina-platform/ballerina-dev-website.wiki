@@ -72,4 +72,10 @@ By default, the arguments of the above command will have the values below.
 - `<relative_path_to_examples>` = `“./examples”`
 - `<relative_path_for_output_HTMLs>` = `“./learn/by-example”`
 
+An example command would be as follows.
+
+```bash
+node ./.github/scripts/bbe/markdownConverter.js "../ballerina-distribution/examples" "./learn/by-example"
+```
+
 >**Note:** Generated output BBE HTML files will be saved in the specified directory.
