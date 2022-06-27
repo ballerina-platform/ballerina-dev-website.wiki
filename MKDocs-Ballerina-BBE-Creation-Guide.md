@@ -1,4 +1,6 @@
-This document is a guide to add a BBE and write its content using markdown syntax.
+## Overview
+
+This document demonstrates how to add a BBE and write its content using markdown syntax.
 
 ## Select the branch to send the BBE update
 
