@@ -30,7 +30,7 @@ Below is the directory structure of a BBE directory (in the `ballerina-distribut
 
 ## Create the markdown file
 
-- In the BBE folder (`./examples/<bbe-url>`), if a markdown file doesn’t exist, create a new markdown file with the name of the BBE.
+In the BBE folder (`./examples/<bbe-url>`), if a markdown file doesn’t exist, create a new markdown file with the name of the BBE.
 
 > E.g., `hello_world.md`
 
