@@ -1,23 +1,12 @@
-## Inputs and outputs
+## Overview
 
-<table>
-    <tr>
-        <td><b>Inputs</b></td>
-        <td>Latest examples directory from ballerina-distribution [<a href="https://github.com/ballerina-platform/ballerina-distribution">1</a>] repository.</td>
-    </tr>
-    <tr>
-        <td><b>Outputs</b></td>
-        <td>HTML files corresponding to the BBEs.</td>
-    </tr>
-</table>
+This script takes the source of the Ballerina By Examples from the `ballerina-distribution` repository and generates the HTML files to be published on the Ballerina website.
 
-## Process
-
-### Prerequisites
+## Prerequisites
 
 Download and install Node.js [[2](https://nodejs.org/en/download/)].
 
-### Install dependencies
+## Install dependencies
 
 >**Note:** The scripts can be found in the [`bbe-generation-v2` branch](https://github.com/ballerina-platform/ballerina-dev-website/tree/bbe-generation-v2/.github/scripts/bbe).
 
@@ -39,7 +28,7 @@ npm install
 cd ../../..
 
 ```
-### Delete the existing BBE HTML files
+## Delete the existing BBE HTML files
 
 You can either;
 
@@ -49,7 +38,9 @@ You can either;
 find ./learn/by-example -type f \( -name "*.html" ! -name "404.html" ! -name "index.html" \) -delete
 ```
 
-### 4. Running the script
+2. Delete only the BBEs that you want to update from the `./learn/by-examples` directory.
+
+## Run the script
 
 - The script `markdownConverter.js` is used to convert the BBE content written in markdown to HTML.
 
@@ -61,7 +52,7 @@ find ./learn/by-example -type f \( -name "*.html" ! -name "404.html" ! -name "in
     <tr>
         <td><b>Inputs</b></td>
         <td>
-            1. Location of the <b>examples</b> directory.</br>
+            1. Location of the <b>examples</b> directory.<br/>
             2. Location of the output to be saved.
         </td>
     </tr>
