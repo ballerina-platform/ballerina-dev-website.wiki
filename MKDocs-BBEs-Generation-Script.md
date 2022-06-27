@@ -1,4 +1,4 @@
-## Inputs and Outputs
+## Inputs and outputs
 
 <table>
     <tr>
@@ -13,30 +13,41 @@
 
 ## Process
 
-### 1. Prerequisites
+### Prerequisites
 
-- Download and install Node.js [[2](https://nodejs.org/en/download/)].
+Download and install Node.js [[2](https://nodejs.org/en/download/)].
 
-### 2. Installing dependencies
+### Install dependencies
 
 >**Note:** The scripts can be found in the [`bbe-generation-v2` branch](https://github.com/ballerina-platform/ballerina-dev-website/tree/bbe-generation-v2/.github/scripts/bbe).
 
-- Navigate to the **script's** directory.
-- Install the dependencies.
+1. Navigate to the directory, which includes the script.
+
+```bash
+cd ./.github/scripts/bbe
+```
+
+2. Install the dependencies.
   
 ```bash
-# navigate to the directory of the script
-cd ./.github/scripts/bbe
-
-# install dependencies
 npm install
-
-# navigate back to the root of the repo
-cd ../../..
 ```
-### 3. Deleting the existing BBE HTML files
 
-- Delete all the HTML files located in the `./learn/by-examples` directory excluding the `404.html` and `index.html` files.
+3. navigate back to the root of the repo
+
+```bash
+cd ../../..
+
+```
+### Delete the existing BBE HTML files
+
+You can either;
+
+1. Delete all the HTML files located in the `./learn/by-examples` directory excluding the `404.html` and `index.html` files by executing the command below.
+
+```bash
+find ./learn/by-example -type f \( -name "*.html" ! -name "404.html" ! -name "index.html" \) -delete
+```
 
 ### 4. Running the script
 
