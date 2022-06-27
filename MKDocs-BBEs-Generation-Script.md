@@ -46,8 +46,8 @@ The script `markdownConverter.js` is used to convert the BBE content written in 
 
 <table>
     <tr>
-        <td><b>Location from root</b></td>
-        <td>./.github/scripts/bbe/markdownConverter.js</td>
+        <td><b>Location from root of the website repo</b></td>
+        <td><code>./.github/scripts/bbe/markdownConverter.js</code></td>
     </tr>
     <tr>
         <td><b>Inputs</b></td>
