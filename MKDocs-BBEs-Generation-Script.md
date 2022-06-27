@@ -62,7 +62,7 @@ The script `markdownConverter.js` is used to convert the BBE content written in 
     </tr>
 </table>
 
-From the root of the ballerina-dev-website repository, run the script using Node.js.
+From the root of the `ballerina-dev-website` repository, run the script using Node.js.
 
 ```bash
 node ./.github/scripts/bbe/markdownConverter.js <relative_path_to_examples> <relative_path_for_output_HTMLs>
