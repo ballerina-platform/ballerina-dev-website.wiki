@@ -12,6 +12,8 @@ The BBE sources can be found in the `<ballerina-distribution-repo>/examples/` di
 
 Below is the directory structure of a BBE directory (in the `ballerina-distribution` repo) in a `tree format`.
 
+>**Note:** A maximum character limit of 100 applies to all BAL files of the BBEs.
+
 > /examples
 >
 > |--- bbe-url
