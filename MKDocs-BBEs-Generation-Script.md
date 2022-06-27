@@ -30,7 +30,7 @@ cd ../../..
 ```
 ## Delete the existing BBE HTML files
 
-You can either;
+You can do either of the below.
 
 1. Delete all the HTML files located in the `./learn/by-examples` directory excluding the `404.html` and `index.html` files by executing the command below.
 
