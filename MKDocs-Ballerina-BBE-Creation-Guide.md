@@ -2,7 +2,7 @@ This document is a guide to add a BBE and write its content using markdown synta
 
 ## 1. Select the branch to send the BBE update
 
-The BBE sources can be found in the `<ballerina-distribution-repo>/examples/` directory>. You can select the branch to update the BBEs as follows.
+The BBE sources can be found in the `<ballerina-distribution-repo>/examples/` directory. You can select the branch to update the BBEs as follows.
 
 - `master` branch - BBE updates that should immediately be reflected in the live site
 - respective update release branch (e.g., `release-2201.2.0`) - BBE updates of the next update release
