@@ -1,6 +1,6 @@
 ## Overview
 
-This script takes the source of the Ballerina By Examples (BBEs) from the `ballerina-distribution` repository and generates the HTML files to be published on the Ballerina website.
+This script takes the source of the Ballerina By Examples (BBEs) from the `ballerina-distribution` repository as the input and generates the HTML files to be published on the Ballerina website.
 
 ## Prerequisites
 
