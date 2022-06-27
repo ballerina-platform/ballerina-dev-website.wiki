@@ -19,6 +19,8 @@
 
 ### 2. Installing dependencies
 
+>**Note:** The scripts can be found in the [`bbe-generation-v2` branch](https://github.com/ballerina-platform/ballerina-dev-website/tree/bbe-generation-v2/.github/scripts/bbe).
+
 - Navigate to the **script's** directory.
 - Install the dependencies.
   
