@@ -8,9 +8,9 @@ Download and install Node.js [[2](https://nodejs.org/en/download/)].
 
 ## Install dependencies
 
->**Note:** The scripts can be found in the [`bbe-generation-v2` branch](https://github.com/ballerina-platform/ballerina-dev-website/tree/bbe-generation-v2/.github/scripts/bbe).
-
 1. Navigate to the directory, which includes the script.
+
+>**Note:** The scripts can be found in the [`bbe-generation-v2` branch](https://github.com/ballerina-platform/ballerina-dev-website/tree/bbe-generation-v2/.github/scripts/bbe).
 
 ```bash
 cd ./.github/scripts/bbe
