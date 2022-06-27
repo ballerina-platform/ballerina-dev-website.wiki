@@ -42,7 +42,7 @@ find ./learn/by-example -type f \( -name "*.html" ! -name "404.html" ! -name "in
 
 ## Run the script
 
-- The script `markdownConverter.js` is used to convert the BBE content written in markdown to HTML.
+The script `markdownConverter.js` is used to convert the BBE content written in markdown to HTML.
 
 <table>
     <tr>
@@ -52,7 +52,7 @@ find ./learn/by-example -type f \( -name "*.html" ! -name "404.html" ! -name "in
     <tr>
         <td><b>Inputs</b></td>
         <td>
-            1. Location of the <b>examples</b> directory.<br/>
+            1. Location of the <code>examples</code> directory.<br/>
             2. Location of the output to be saved.
         </td>
     </tr>
@@ -62,15 +62,14 @@ find ./learn/by-example -type f \( -name "*.html" ! -name "404.html" ! -name "in
     </tr>
 </table>
 
-- From the root of the ballerina-dev-website repository, run the script using Node.js.
+From the root of the ballerina-dev-website repository, run the script using Node.js.
 
 ```bash
 node ./.github/scripts/bbe/markdownConverter.js <relative_path_to_examples> <relative_path_for_output_HTMLs>
 ```
 
-> By default,
->
->1. <relative_path_to_examples> = “./examples”
->2. <relative_path_for_output_HTMLs> = “./learn/by-example”
+By default, the arguments of the above command will have the values below.
+- `<relative_path_to_examples>` = `“./examples”`
+- `<relative_path_for_output_HTMLs>` = `“./learn/by-example”`
 
-- Generated output BBE HTML files will be saved in the specified directory.
+>**Note:** Generated output BBE HTML files will be saved in the specified directory.
