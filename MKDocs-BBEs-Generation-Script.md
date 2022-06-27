@@ -1,6 +1,6 @@
 ## Overview
 
-This script takes the source of the Ballerina By Examples from the `ballerina-distribution` repository and generates the HTML files to be published on the Ballerina website.
+This script takes the source of the Ballerina By Examples (BBEs) from the `ballerina-distribution` repository and generates the HTML files to be published on the Ballerina website.
 
 ## Prerequisites
 
@@ -22,7 +22,7 @@ cd ./.github/scripts/bbe
 npm install
 ```
 
-3. navigate back to the root of the repo
+3. Navigate back to the root of the repo.
 
 ```bash
 cd ../../..
