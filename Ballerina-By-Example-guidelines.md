@@ -10,6 +10,8 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 ## Creation guidelines
 
+>**Info:** For instructions on creating BBEs, see [Create Ballerina By Examples](https://github.com/ballerina-platform/ballerina-dev-website/wiki/Create-Ballerina-By-Examples).
+
 1. Each new BBE should have its own directory named after it. The directory name should be in all lowercase letters. Use hyphens (`-`) in the directory names (e.g., `hello-world`) and underscores (`_`) in the file names (e.g., `hello_world.bal`).
 
 2. If a new example is added/deleted, update the `index.json` file as well.
