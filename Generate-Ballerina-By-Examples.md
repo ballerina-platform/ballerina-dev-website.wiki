@@ -40,7 +40,7 @@ find ./learn/by-example -type f \( -name "*.html" ! -name "404.html" ! -name "in
 
 ## Run the script
 
-The script `markdownConverter.js` is used to convert the BBE content written in markdown to HTML.
+The `markdownConverter.js` script is used to convert the BBE content written in markdown to HTML.
 
 <table>
     <tr>
