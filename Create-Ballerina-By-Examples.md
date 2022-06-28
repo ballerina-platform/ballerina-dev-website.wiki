@@ -1,6 +1,8 @@
 ## Overview
 
-This document demonstrates how to add a BBE and write its content using markdown syntax.
+This document demonstrates how to add a BBE and write its content using markdown syntax. 
+
+>**Info:** For best practices to be followed when creating BBEs, see [Ballerina By Example guidelines](https://github.com/ballerina-platform/ballerina-dev-website/wiki/Ballerina-By-Example-guidelines).
 
 ## Select the branch to send the BBE update
 
