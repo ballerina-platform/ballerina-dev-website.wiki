@@ -82,7 +82,7 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 ## Output-related guidelines   
 
-1. As a best practice, add the `bal` command and the corresponding output as a common pattern in the `.out` files.
+As a best practice, add the `bal` command and the corresponding output as a common pattern in the `.out` files.
 
     For an example with main:
 
