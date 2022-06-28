@@ -28,20 +28,18 @@ Below is the directory structure of a BBE directory (in the `ballerina-distribut
 >
 > |&nbsp;&nbsp;&nbsp;&nbsp;|--- **md_file**
 
-
 The above files can be described as follows.
+- `.bal` - sample code to display on the Ballerina website.
+- `.md` - sample content displayed in each example on the Ballerina website. The name should be the same as the name of the directory with hyphens replaced by underscores.
+- `.out` - output of the sample displayed at the bottom inside a black colour box on the Ballerina website. The output file for a particular `.bal` file should have the same name as the `.bal` file but with the `.out` extension.
+- `_test.bal` - Contains the test to validate the output of the BBE during the build time. 
 
-    - `.bal` - sample code to display on the Ballerina website.
-    - `.md` - sample content displayed in each example on the Ballerina website. The name should be the same as the name of the directory with hyphens replaced by underscores.
-    - `.out` - output of the sample displayed at the bottom inside a black colour box on the Ballerina website. The output file for a particular `.bal` file should have the same name as the `.bal` file but with the `.out` extension.
-    - `_test.bal` - Contains the test to validate the output of the BBE during the build time. 
+   For example,
 
-        For example,
-
-        <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/bbe-folder-structure.png" alt="BBE folder structure" width="250" height="150">
-    - `.metatags` - Contains the meta description and keywords to build SEO in the webpage. The description should be 50-160 characters long, and there should be 3-5 keywords that are comma-separated.
+   <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/bbe-folder-structure.png" alt="BBE folder structure" width="250" height="150">
+- `.metatags` - Contains the meta description and keywords to build SEO in the webpage. The description should be 50-160 characters long, and there should be 3-5 keywords that are comma-separated.
     
-        For example, see the  [Hello World BBE .metatags file](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags). 
+    For example, see the  [Hello World BBE .metatags file](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags). 
 
 >**Info:** You can add `.proto`,`.conf`, and `.toml` etc. files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
 
