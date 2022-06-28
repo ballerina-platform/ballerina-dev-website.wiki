@@ -30,25 +30,7 @@ Below is a list of guidelines that must be followed when updating and adding new
         	}
     	]
     }
-    ```
-
-3. Each new example should contain at least the following files.
-
-    - `.bal` - sample code to display on the Ballerina website.
-    - `.md` - sample content displayed in each example on the Ballerina website. The name should be the same as the name of the directory with hyphens replaced by underscores.
-    - `.out` - output of the sample displayed at the bottom inside a black colour box on the Ballerina website. The output file for a particular `.bal` file should have the same name as the `.bal` file but with the `.out` extension.
-    - `_test.bal` - Contains the test to validate the output of the BBE during the build time. 
-
-        For example,
-
-        <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/bbe-folder-structure.png" alt="BBE folder structure" width="250" height="150">
-    - `.metatags` - Contains the meta description and keywords to build SEO in the webpage. The description should be 50-160 characters long, and there should be 3-5 keywords that are comma-separated.
-    
-        For example, see the  [Hello World BBE .metatags file](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags).  
-
-4. You can add `.proto`,`.conf`, and `.toml` etc. files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
-
-       >**Note:** The `.proto` files will be displayed first on the website. The `.conf` and `.toml` files will be displayed just before the last `.out` file.
+    ``` 
 
 5. Service examples demonstrating client-server scenarios have a `.bal` file only for the server and two different output files. That is, one to display the server output (`.server.out` file) and the other (`.client.out` file) to display the cURL command and the output. These two separate output files can be introduced with `.server` and `.client` suffixed to the file names. 
 
@@ -95,6 +77,8 @@ Below is a list of guidelines that must be followed when updating and adding new
 2. All titles should be in sentence case (i.e., only the first letter of the title should be in uppercase).
 
 3. All keywords and any other word, which needs to be highlighted should be used with backquotes (e.g.,  `xml`).  Do not use a single quote as it will not get highlighted on the Ballerina website. 
+
+4. The files will be displayed on the website in the order in which you include them in the markdown file.
 
 ## Output-related guidelines   
 
