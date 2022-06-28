@@ -8,6 +8,8 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 3. All titles should be in sentence case (i.e., only the first letter of the title should be in uppercase).
 
+3. All keywords and any other word, which needs to be highlighted should be used with backquotes (e.g.,  `xml`).  Do not use a single quote as it will not get highlighted on the Ballerina website. 
+
 ## Creation guidelines
 
 1. Each new BBE should have its own directory named after it. The directory name should be in all lowercase letters. Use hyphens (`-`) in the directory names (e.g., `hello-world`) and underscores (`_`) in the file names (e.g., `hello_world.bal`).
@@ -78,25 +80,18 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 >**Note:** The `.proto` files will be displayed first on the website. The `.conf` and `.toml` files will be displayed just before the last `.out` file.
 
-11. Use language features to make the examples look elegant (and small). For example, string templates, functional iteration, anonymous functions, etc.
 
-12. Use meaningful variable names, function names, etc.
+## Ballerina code related guidelines
 
-13. Remove unused imports in `.bal` files.
+1. Use language features to make the examples look elegant (and small). For example, string templates, functional iteration, anonymous functions, etc.
 
-14. Format the Ballerina source using an IDE Plugin. 
+2. Use meaningful variable names, function names, etc.
 
-15. Do not set (too many or any) optional properties in BBEs (e.g., JDBC connection pooling props). Users will figure it out with code assistance or with additional documentation as those will be covered in the User Guide. Also, all the possible options will be covered in the API docs.
+3. Remove unused imports in `.bal` files.
 
-16. All keywords and any other word, which needs to be highlighted should be used with backquotes (e.g.,  `xml`).  Do not use a single quote as it will not get highlighted on the Ballerina website. 
+4. Format the Ballerina source using an IDE Plugin. 
 
-    For example, if the keywords are added with backquotes in the BAL file of the BBE as follows,
-
-    ![Code comment in BAL file](https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/bal-file-comment.png)
-
-    will get highlighted in the Ballerina website as follows.
-
-    ![Comment in the BBE](https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/bbe-comment.png)
+5. Do not set (too many or any) optional properties in BBEs (e.g., JDBC connection pooling props). Users will figure it out with code assistance or with additional documentation as those will be covered in the User Guide. Also, all the possible options will be covered in the API docs.
 
 17. Simplify error handling. Use `check` whenever possible. These examples do not need to show all possible error-handling situations. These possibilities can be shown in the actual error-handling BBEs.
 
