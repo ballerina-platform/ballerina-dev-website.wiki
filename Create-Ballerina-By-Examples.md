@@ -12,7 +12,7 @@ The BBE sources can be found in the `<ballerina-distribution-repo>/examples/` di
 
 ## Create the directory structure of a BBE
 
-Below is the directory structure of a BBE directory (in the `ballerina-distribution` repo) in a `tree format`.
+Below is the directory structure of a BBE directory (in the `ballerina-distribution` repo).
 
 >**Info:** In addition to this basic structure, you can add `.proto`,`.conf`, and `.toml` etc. files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
 
