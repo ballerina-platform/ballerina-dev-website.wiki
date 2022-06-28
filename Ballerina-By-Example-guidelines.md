@@ -46,12 +46,7 @@ Below is a list of guidelines that must be followed when updating and adding new
         <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/bbe-folder-structure.png" alt="BBE folder structure" width="250" height="150">
     - `.metatags` - Contains the meta description and keywords to build SEO in the webpage. The description should be 50-160 characters long, and there should be 3-5 keywords that are comma-separated.
     
-        For example,
-        
-        [Hello World BBE .metatags file](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags)  
-        description: BBE on how to print “Hello, World!” using a main function in Ballerina. A public function named main is considered as an entry point to a Ballerina program.  
-        keywords: ballerina, ballerina by example, bbe, hello world main function
-        
+For example, see the  [Hello World BBE .metatags file](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags).     
 
 6. Write the `.description` file content in general markdown syntax.
 
