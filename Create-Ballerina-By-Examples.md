@@ -28,6 +28,7 @@ Below is the directory structure of a BBE directory (in the `ballerina-distribut
 >
 > |&nbsp;&nbsp;&nbsp;&nbsp;|--- **md_file**
 
+
 The above files can be described as follows.
 
     - `.bal` - sample code to display on the Ballerina website.
