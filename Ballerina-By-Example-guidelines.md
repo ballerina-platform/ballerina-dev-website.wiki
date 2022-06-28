@@ -44,8 +44,6 @@ Below is a list of guidelines that must be followed when updating and adding new
 
     <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/mulitple-bal-files.png" alt="A service example" width="350" height="150">
 
-    >**Note:** The `publisher.bal` file and its `publisher.out` file will be displayed first on the website (before the subscriber files).
-
 ## Ballerina code related guidelines
 
 1. Use language features to make the examples look elegant (and small). For example, string templates, functional iteration, anonymous functions, etc.
