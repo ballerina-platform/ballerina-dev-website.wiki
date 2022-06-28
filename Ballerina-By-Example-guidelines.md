@@ -40,10 +40,6 @@ Below is a list of guidelines that must be followed when updating and adding new
 
     For example, see the  `hello_world_service.server.out` and `hello_world_service.client.out` files below of the [Hello World Service BBE](https://github.com/ballerina-platform/ballerina-distribution/tree/master/examples/hello-world-service).
 
-    <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/service-examples.png" alt="A service example" width="250" height="150">
-
-    >**Note:** The `server.out` file will be displayed first on the website.
-
 6. Unless it is really required, it is not encouraged to have multiple BAL files in the same sample. In that case, each BAL file can have its own name and the `.out` file should match the name of the `.bal` file. For example,
 
     <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/mulitple-bal-files.png" alt="A service example" width="350" height="150">
