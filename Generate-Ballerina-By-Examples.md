@@ -79,3 +79,7 @@ node ./.github/scripts/bbe/markdownConverter.js "../ballerina-distribution/examp
 ```
 
 >**Note:** Generated output BBE HTML files will be saved in the specified directory.
+
+## Verify on the Ballerina website
+
+Deploy the generated HTML files on the Ballerina website by replacing the `<ballerina-dev-website>/learn/by-example` directory and [verify your changes locally](https://github.com/ballerina-platform/ballerina-dev-website/blob/dev/README.md).
