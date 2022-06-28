@@ -14,7 +14,7 @@ The BBE sources can be found in the `<ballerina-distribution-repo>/examples/` di
 
 Below is the directory structure of a BBE directory (in the `ballerina-distribution` repo) in a `tree format`.
 
->**Note:** A maximum character limit of 100 applies to all BAL files of the BBEs.
+>**Note:** A maximum character limit of 100 applies to all BAL files of the BBEs. Also, you can remove the extra line breaks added in the code comments of the BAL files that were used to render the RHS comments correctly in the previous design.
 
 > /examples
 >
