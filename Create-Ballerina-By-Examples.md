@@ -16,17 +16,14 @@ Below is the directory structure of a BBE directory (in the `ballerina-distribut
 
 >**Info:** In addition to this basic structure, you can add `.proto`,`.conf`, and `.toml` etc. files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
 
-> /examples
->
-> |--- bbe-url
->
-> |&nbsp;&nbsp;&nbsp;&nbsp;|--- bal_file(s)
->
-> |&nbsp;&nbsp;&nbsp;&nbsp;|--- out_file(s)
->
-> |&nbsp;&nbsp;&nbsp;&nbsp;|--- metatags_file
->
-> |&nbsp;&nbsp;&nbsp;&nbsp;|--- **md_file**
+```bash
+/examples
+|--- bbe-url
+|&nbsp;&nbsp;&nbsp;&nbsp;|--- bal_file(s)
+|&nbsp;&nbsp;&nbsp;&nbsp;|--- out_file(s)
+|&nbsp;&nbsp;&nbsp;&nbsp;|--- metatags_file
+|&nbsp;&nbsp;&nbsp;&nbsp;|--- **md_file**
+```
 
 The above files can be described as follows.
 - `.bal` - sample code to display on the Ballerina website.
