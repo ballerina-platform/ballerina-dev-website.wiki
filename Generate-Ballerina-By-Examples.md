@@ -76,7 +76,7 @@ An example command would be as follows.
 node ./.github/scripts/bbe/markdownConverter.js "../ballerina-distribution/examples" "./learn/by-example"
 ```
 
->**Note:** Generated output BBE HTML files will be saved in the specified directory.
+   >**Note:** Generated output BBE HTML files will be saved in the specified directory.
 
 ## Verify on the Ballerina website
 
