@@ -20,7 +20,7 @@ Below is the directory structure of a BBE directory (in the `ballerina-distribut
 - `.md` - sample content displayed in each example on the Ballerina website. The name should be the same as the name of the directory with hyphens replaced by underscores.
 - `.out` - output of the sample displayed at the bottom inside a black colour box on the Ballerina website. The output file for a particular `.bal` file should have the same name as the `.bal` file but with the `.out` extension.
 - `_test.bal` - Contains the test to validate the output of the BBE during the build time. 
-- `.metatags` - Contains the meta description and keywords to build SEO in the webpage. The description should be 50-160 characters long, and there should be 3-5 keywords that are comma-separated. For example, see the [`.metatags` file of the `Hello world` BBE](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags). 
+- `.metatags` - Contains the meta description and keywords to build SEO in the webpage. The description should be 50-160 characters long, and there should be 3-5 keywords that are comma-separated. For example, see the [`hello_world.metatags` file](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags). 
 
 For example,
 
