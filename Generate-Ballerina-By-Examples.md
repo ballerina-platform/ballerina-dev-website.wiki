@@ -4,7 +4,7 @@ A script is used to take the source of the Ballerina By Examples (BBEs) from the
 
 ## Prerequisites
 
-Download and install Node.js [[2](https://nodejs.org/en/download/)].
+Download and install [Node.js](https://nodejs.org/en/download/).
 
 ## Install dependencies
 
