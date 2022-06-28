@@ -1,9 +1,4 @@
-- [Ballerina By Examples guidelines](#ballerina-by-examples-guidelines)
-- [Ballerina API documentation guidelines](#ballerina-api-documentation-guidelines)
-
 Below is a list of guidelines that must be followed when updating and adding new BBEs and API Docs.
-
-## Ballerina By Examples guidelines
 
 1. Make the BBEs small, simple, and straightforward. Do not create examples with large lines of code. Otherwise, it will require scrolling through a large example to understand the use case. 
 
