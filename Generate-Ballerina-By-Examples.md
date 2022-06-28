@@ -2,13 +2,11 @@
 
 A script is used to take the source of the Ballerina By Examples (BBEs) from the `ballerina-distribution` repository as the input and generates the HTML files to be published on the Ballerina website.
 
-## Prerequisites
+## Set up the prerequisites
 
-Download and install [Node.js](https://nodejs.org/en/download/).
+1. Download and install [Node.js](https://nodejs.org/en/download/).
 
-## Install dependencies
-
-1. Navigate to the directory, which includes the script.
+2. Navigate to the directory, which includes the script.
 
 >**Note:** The scripts can be found in the [`bbe-generation-v2` branch](https://github.com/ballerina-platform/ballerina-dev-website/tree/bbe-generation-v2/.github/scripts/bbe).
 
@@ -16,18 +14,18 @@ Download and install [Node.js](https://nodejs.org/en/download/).
 cd ./.github/scripts/bbe
 ```
 
-2. Install the dependencies.
+3. Install the dependencies.
   
 ```bash
 npm install
 ```
 
-3. Navigate back to the root of the repo.
+4. Navigate back to the root of the repo.
 
 ```bash
 cd ../../..
-
 ```
+
 ## Delete the existing BBE HTML files
 
 You can do either of the below.
