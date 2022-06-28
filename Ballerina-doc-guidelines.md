@@ -1,24 +1,13 @@
-- [Ballerina documentation components](#ballerina-documentation-components)
 - [Ballerina By Examples guidelines](#ballerina-by-examples-guidelines)
 - [Ballerina API documentation guidelines](#ballerina-api-documentation-guidelines)
 
-## Ballerina documentation components
-
-Ballerina language documentation consists of the main components below.
-
-- [Ballerina By Examples](https://ballerina.io/learn/by-example/) - play the role of a quick reference example for language features,libraries, and extensions that are used frequently. It can be thought of as a cut-down version of the User Guide, which tries to introduce the features with quick examples to get an in-depth but practical understanding of a feature.
-- [Learn](https://ballerina.io/learn/) - provides detailed explanations on how a specific feature will work along with some comprehensive examples. It will not necessarily cover all the APIs that are available (that will be covered in API Docs). For example, when considering the I/O APIs, it will not be feasible to cover all the I/O types and operations supported by them.
-- [API Docs](https://ballerina.io/learn/api-docs/ballerina/) - include all the possible options and parameter information that are relevant when using an API along with suitable examples. 
-
-Therefore, the combination of the Ballerina By Examples, User Guide, and API Docs represent the complete knowledge required for a Ballerina developer. There will be an overlap of content between these. For example, the User Guide has examples and functionality details to explain language-level features. 
-
-The below is a list of guidelines that must be followed when updating and adding new BBEs and API Docs.
+Below is a list of guidelines that must be followed when updating and adding new BBEs and API Docs.
 
 ## Ballerina By Examples guidelines
 
-1. Make the BBEs small, simple, and straight forward. Do not create examples with large lines of code. Otherwise, it will require to scroll through a large example to understand the use case. 
+1. Make the BBEs small, simple, and straightforward. Do not create examples with large lines of code. Otherwise, it will require scrolling through a large example to understand the use case. 
 
-2. Create realistic examples whenever possible. Make sure the example, which explains some feature shows a practical scenario when it can be used. However, sometimes, it may not be possible to create a small-enough practical scenario. It will be required to use your judgement to decide that. 
+2. Create realistic examples whenever possible. Make sure the example, which explains some features shows a practical scenario when it can be used. However, sometimes, it may not be possible to create a small-enough practical scenario. It will be required to use your judgment to decide that. 
 
 3. Each new BBE should have its own directory named after it. The directory name should be in all lowercase letters. Use hyphens (`-`) in the directory names (e.g., `hello-world`) and underscores (`_`) in the file names (e.g., `hello_world.bal`).
 
@@ -48,9 +37,9 @@ The below is a list of guidelines that must be followed when updating and adding
 
 5. Each new example should contain at least the following files.
 
-    - `.bal` - sample code to display in the Ballerina website.
-    - `.md` - sample content displayed in each example in the Ballerina website. The name should be the same as the name of the directory with hyphens replaced by underscores.
-    - `.out` - output of the sample displayed at the bottom inside a black colour box in in the Ballerina website. The output file for a particular `.bal` file should have the same name as the `.bal` file but with the `.out` extension.
+    - `.bal` - sample code to display on the Ballerina website.
+    - `.md` - sample content displayed in each example on the Ballerina website. The name should be the same as the name of the directory with hyphens replaced by underscores.
+    - `.out` - output of the sample displayed at the bottom inside a black colour box on the Ballerina website. The output file for a particular `.bal` file should have the same name as the `.bal` file but with the `.out` extension.
     - `_test.bal` - Contains the test to validate the output of the BBE during the build time. 
 
         For example,
@@ -85,7 +74,7 @@ The below is a list of guidelines that must be followed when updating and adding
 
     >**Note:** The `server.out` file will be displayed first on the website.
     
-9. Unless it is really required, it is not encouraged to have multiple BAL files in the same sample. In that case, each BAL file can have its own name and the `.out` file should match with the name of the `.bal` file. For example,
+9. Unless it is really required, it is not encouraged to have multiple BAL files in the same sample. In that case, each BAL file can have its own name and the `.out` file should match the name of the `.bal` file. For example,
 
     <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/mulitple-bal-files.png" alt="A service example" width="350" height="150">
 
@@ -103,9 +92,9 @@ The below is a list of guidelines that must be followed when updating and adding
 
 14. Format the Ballerina source using an IDE Plugin. 
 
-15. Do not set (too many or any) optional properties in BBEs (e.g., JDBC connection pooling props). Users will figure it out with code assist or with additional documentation as those will be covered in the User Guide. Also, all the possible options will be covered in the API docs.
+15. Do not set (too many or any) optional properties in BBEs (e.g., JDBC connection pooling props). Users will figure it out with code assistance or with additional documentation as those will be covered in the User Guide. Also, all the possible options will be covered in the API docs.
 
-16. All keywords and any other word, which needs to be highlighted should be used with backquotes (e.g.,  `xml`).  Do not use a single quote as it will not get highlighted in the Ballerina website. 
+16. All keywords and any other word, which needs to be highlighted should be used with backquotes (e.g.,  `xml`).  Do not use a single quote as it will not get highlighted on the Ballerina website. 
 
     For example, if the keywords are added with backquotes in the BAL file of the BBE as follows,
 
@@ -119,7 +108,7 @@ The below is a list of guidelines that must be followed when updating and adding
 
 18. As a practice, use `ballerina/io` methods in main examples and `ballerina/log` methods in the examples with services. Do not use both `io:println` and `log:printInfo` in the same sample.
 
-19. Keep the length of the code lines in BBEs to a maximum character count of 100 per line in BAL files. Else, they get wrapped and you get horizontal scroll bars in the code view in the website reducing the readibility.
+19. Keep the length of the code lines in BBEs to a maximum character count of 100 per line in BAL files. Else, they get wrapped and you get horizontal scroll bars in the code view in the website reducing the readability.
 
     <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/max-char-count.png" alt="Max character count" width="520" height="70">
 
@@ -135,13 +124,13 @@ The below is a list of guidelines that must be followed when updating and adding
 
 3. Module-level documentation page needs to introduce the general concept of the API and the main APIs that are used. In the I/O API scenario, this would be the aspects such as the channels concept, how we have different types of channels etc., and their common behavior. 
 
-    For example, [Rust’s I/O API documentation](https://doc.rust-lang.org/std/io/index.html) is a good example for this. After the module overview, for each object, record, function, a separate documentation page is added, which will contain their individual details and also their specific examples. For example, see [Struct std::io::Cursor](https://doc.rust-lang.org/std/io/struct.Cursor.html) and [Struct std::io::BufReader](https://doc.rust-lang.org/std/io/struct.BufReader.html). Some APIs that were featured in the main module page will need to again have their own examples in their respective page. Therefore, there will be some overlap of information in that area. 
+    For example, [Rust’s I/O API documentation](https://doc.rust-lang.org/std/io/index.html) is a good example for this. After the module overview, for each object, record, and function, a separate documentation page is added, which will contain their individual details and also their specific examples. For example, see [Struct std::io::Cursor](https://doc.rust-lang.org/std/io/struct.Cursor.html) and [Struct std::io::BufReader](https://doc.rust-lang.org/std/io/struct.BufReader.html). Some APIs that were featured in the main module page will need to again have their own examples on their respective page. Therefore, there will be some overlap of information in that area. 
 
-4. The examples in the API Docs need to be short. Mostly, shorter than BBEs. They usually explain a quick API operation and not a complete, end to end scenario. The same guidelines for BBEs as above should be used for API Docs to keep the examples small and clear. 
+4. The examples in the API Docs need to be short. Mostly, shorter than BBEs. They usually explain a quick API operation and not a complete, end-to-end scenario. The same guidelines for BBEs as above should be used for API Docs to keep the examples small and clear. 
 
-5. You should not try to refer to examples in BBEs here with links, but rather have separate examples. This is because the required examples will probably not match the examples in the BBEs in the first place. The API docs will probably have more examples, when it explains each API operation etc. Also, users will not want to click another link and navigate away from the API docs to a separate BBE page. Rather, they will need to see the example in the same place where the API is described. 
+5. You should not try to refer to examples in BBEs here with links, but rather have separate examples. This is because the required examples will probably not match the examples in the BBEs in the first place. The API docs will probably have more examples when it explains each API operation etc. Also, users will not want to click another link and navigate away from the API docs to a separate BBE page. Rather, they will need to see the example in the same place where the API is described. 
 
-6. The examples should be self-contained. They should contain a fully working program when an example is given, such as all the imports, and a main function. The Ballerina documentation generator can later remove any redundant code segments in a post-processing operation. This is required, since this code should be runnable from the documentation website. 
+6. The examples should be self-contained. They should contain a fully working program when an example is given, such as all the imports, and a main function. The Ballerina documentation generator can later remove any redundant code segments in a post-processing operation. This is required since this code should be runnable from the documentation website. 
 
 7. In scenarios such as error value returns, all possible error types and their scenarios should be mentioned clearly. There should not be statements such as `returns error when something goes wrong`. 
 `{"mode":"full","isActive":false}`
