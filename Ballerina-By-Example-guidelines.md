@@ -64,26 +64,6 @@ Below is a list of guidelines that must be followed when updating and adding new
 
     >**Note:** The `publisher.bal` file and its `publisher.out` file will be displayed first on the website (before the subscriber files).
 
-## Content-related guidelines
-
-1. Write the `.description` file content in general markdown syntax.
-
-2. All titles should be in sentence case (i.e., only the first letter of the title should be in uppercase).
-
-3. All keywords and any other word, which needs to be highlighted should be used with backquotes (e.g.,  `xml`).  Do not use a single quote as it will not get highlighted on the Ballerina website. 
-
-## Output-related guidelines   
-
-1. As a best practice, add the `bal` command and the corresponding output as a common pattern in the `.out` files.
-
-    For an example with main:
-
-    ```bash
-    $ bal grpc --input grpc_bidirectional_streaming.proto  --output stubs
-    Successfully extracted the library files.
-    Successfully generated the Ballerina file.
-    ```
-
 ## Ballerina code related guidelines
 
 1. Use language features to make the examples look elegant (and small). For example, string templates, functional iteration, anonymous functions, etc.
@@ -107,3 +87,23 @@ Below is a list of guidelines that must be followed when updating and adding new
 9. Add comments in the BAL files as much as possible with “//” as they are used as a mechanism to describe the code.
 
 10. The comments should be valid sentences (i.e. start with an upper case letter and end with a full stop etc.), and try to keep the code-level comments short. 
+
+## Content-related guidelines
+
+1. Write the `.description` file content in general markdown syntax.
+
+2. All titles should be in sentence case (i.e., only the first letter of the title should be in uppercase).
+
+3. All keywords and any other word, which needs to be highlighted should be used with backquotes (e.g.,  `xml`).  Do not use a single quote as it will not get highlighted on the Ballerina website. 
+
+## Output-related guidelines   
+
+1. As a best practice, add the `bal` command and the corresponding output as a common pattern in the `.out` files.
+
+    For an example with main:
+
+    ```bash
+    $ bal grpc --input grpc_bidirectional_streaming.proto  --output stubs
+    Successfully extracted the library files.
+    Successfully generated the Ballerina file.
+    ```
