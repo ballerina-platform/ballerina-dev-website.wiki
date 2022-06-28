@@ -5,6 +5,6 @@
   - [Ballerina By Example generation](https://github.com/ballerina-platform/ballerina-dev-website/wiki/Ballerina-By-Example-generation)
 - Ballerina API documentation 
   - [Ballerina API documentation guidelines](https://github.com/ballerina-platform/ballerina-dev-website/wiki/Ballerina-API-documentation-guidelines)
-  - [Generate API Docs locally](https://github.com/ballerina-platform/ballerina-dev-website/wiki/Generate-API-Docs-locally)
+  - [API Docs local generation](https://github.com/ballerina-platform/ballerina-dev-website/wiki/API-Docs-local-generation)
  
 
