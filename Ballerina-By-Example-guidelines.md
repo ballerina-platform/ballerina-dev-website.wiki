@@ -8,7 +8,7 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 3. After creating/updating BBEs, [generate the HTML files](https://github.com/ballerina-platform/ballerina-dev-website/wiki/Generate-Ballerina-By-Examples) and deploy them on the website to verify if everything is displayed correctly.
 
-## Creation guidelines
+## Creation-related guidelines
 
 >**Info:** For instructions on creating BBEs, see [Create Ballerina By Examples](https://github.com/ballerina-platform/ballerina-dev-website/wiki/Create-Ballerina-By-Examples).
 
