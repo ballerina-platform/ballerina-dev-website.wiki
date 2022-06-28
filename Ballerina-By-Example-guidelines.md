@@ -50,11 +50,11 @@ Below is a list of guidelines that must be followed when updating and adding new
     
         For example, see the  [Hello World BBE .metatags file](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags).  
 
-6. 10. You can add `.proto`,`.conf`, and `.toml` etc. files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
+4. You can add `.proto`,`.conf`, and `.toml` etc. files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
 
->**Note:** The `.proto` files will be displayed first on the website. The `.conf` and `.toml` files will be displayed just before the last `.out` file.
+       >**Note:** The `.proto` files will be displayed first on the website. The `.conf` and `.toml` files will be displayed just before the last `.out` file.
 
-7. Service examples demonstrating client-server scenarios have a `.bal` file only for the server and two different output files. That is, one to display the server output (`.server.out` file) and the other (`.client.out` file) to display the cURL command and the output. These two separate output files can be introduced with `.server` and `.client` suffixed to the file names. 
+5. Service examples demonstrating client-server scenarios have a `.bal` file only for the server and two different output files. That is, one to display the server output (`.server.out` file) and the other (`.client.out` file) to display the cURL command and the output. These two separate output files can be introduced with `.server` and `.client` suffixed to the file names. 
 
     For example, see the  `hello_world_service.server.out` and `hello_world_service.client.out` files below of the [Hello World Service BBE](https://github.com/ballerina-platform/ballerina-distribution/tree/master/examples/hello-world-service).
 
@@ -62,13 +62,19 @@ Below is a list of guidelines that must be followed when updating and adding new
 
     >**Note:** The `server.out` file will be displayed first on the website.
 
-## Content-related guidelines
+6. Unless it is really required, it is not encouraged to have multiple BAL files in the same sample. In that case, each BAL file can have its own name and the `.out` file should match the name of the `.bal` file. For example,
 
-## Output-related guidelines   
+    <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/mulitple-bal-files.png" alt="A service example" width="350" height="150">
+
+    >**Note:** The `publisher.bal` file and its `publisher.out` file will be displayed first on the website (before the subscriber files).
+
+## Content-related guidelines
 
 1. Write the `.description` file content in general markdown syntax.
 
-7. As a best practice, add the `bal` command and the corresponding output as a common pattern in the `.out` files.
+## Output-related guidelines   
+
+1. As a best practice, add the `bal` command and the corresponding output as a common pattern in the `.out` files.
 
     For an example with main:
 
@@ -77,13 +83,6 @@ Below is a list of guidelines that must be followed when updating and adding new
     Successfully extracted the library files.
     Successfully generated the Ballerina file.
     ```
-    
-9. Unless it is really required, it is not encouraged to have multiple BAL files in the same sample. In that case, each BAL file can have its own name and the `.out` file should match the name of the `.bal` file. For example,
-
-    <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/mulitple-bal-files.png" alt="A service example" width="350" height="150">
-
-    >**Note:** The `publisher.bal` file and its `publisher.out` file will be displayed first on the website (before the subscriber files).
-
 
 ## Ballerina code related guidelines
 
