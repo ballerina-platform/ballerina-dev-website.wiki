@@ -6,6 +6,8 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 2. Create realistic examples whenever possible. Make sure the example, which explains some features shows a practical scenario when it can be used. However, sometimes, it may not be possible to create a small-enough practical scenario. It will be required to use your judgment to decide that. 
 
+3. After creating/updating BBEs, [generate the HTML files](https://github.com/ballerina-platform/ballerina-dev-website/wiki/Generate-Ballerina-By-Examples) and deploy them on the website to verify if everything is displayed correctly.
+
 ## Creation guidelines
 
 1. Each new BBE should have its own directory named after it. The directory name should be in all lowercase letters. Use hyphens (`-`) in the directory names (e.g., `hello-world`) and underscores (`_`) in the file names (e.g., `hello_world.bal`).
