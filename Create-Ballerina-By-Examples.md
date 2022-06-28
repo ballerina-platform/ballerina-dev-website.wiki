@@ -14,7 +14,7 @@ The BBE sources can be found in the `<ballerina-distribution-repo>/examples/` di
 
 Below is the directory structure of a BBE directory (in the `ballerina-distribution` repo).
 
->**Info:** In addition to this basic structure, you can add `.proto`,`.conf`, and `.toml` etc. files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
+>**Info:** In addition to this basic structure, you can add `.proto`,`.conf`, and `.toml` etc. files also to be displayed on the website. For example, see the [`GRPC bidirectional streaming`](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html) BBE.
 
 - `.bal` - sample code to display on the Ballerina website.
 - `.md` - sample content displayed in each example on the Ballerina website. The name should be the same as the name of the directory with hyphens replaced by underscores.
