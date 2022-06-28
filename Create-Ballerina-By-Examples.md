@@ -24,10 +24,6 @@ Below is the directory structure of a BBE directory (in the `ballerina-distribut
 - `_test.bal` - Contains the test to validate the output of the BBE during the build time. 
 - `.metatags` - Contains the meta description and keywords to build SEO in the webpage. The description should be 50-160 characters long, and there should be 3-5 keywords that are comma-separated. For example, see the [`hello_world.metatags` file](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags). 
 
-For example,
-
-<img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/bbe-folder-structure.png" alt="BBE folder structure" width="250" height="150">
-
 ## Create the markdown file
 
 In the BBE folder (`./examples/<bbe-url>`), if a markdown file doesn’t exist, create a new markdown file with the name of the BBE.
