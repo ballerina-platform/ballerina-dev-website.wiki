@@ -22,7 +22,7 @@ The below is a list of guidelines that must be followed when updating and adding
 
 3. Each new BBE should have its own directory named after it. The directory name should be in all lowercase letters. Use hyphens (`-`) in the directory names (e.g., `hello-world`) and underscores (`_`) in the file names (e.g., `hello_world.bal`).
 
->**Note:** The first letter of every word in the title of the BBE should be uppercase. Never capitalize prepositions and conjunctions of four or fewer letters. Words with five or more letters, regardless of whether the word is a conjunction or preposition, must be capitalized.
+>**Note:** All titles should be in sentence case (i.e., only the first letter of the title should be in uppercase).
 
 4. If a new example is added/deleted, update the `index.json` file as well.
 
@@ -49,7 +49,7 @@ The below is a list of guidelines that must be followed when updating and adding
 5. Each new example should contain at least the following files.
 
     - `.bal` - sample code to display in the Ballerina website.
-    - `.description` - sample description displayed at the top of each example in the Ballerina website. The name should be the same as the name of the directory with hyphens replaced by underscores.
+    - `.md` - sample content displayed in each example in the Ballerina website. The name should be the same as the name of the directory with hyphens replaced by underscores.
     - `.out` - output of the sample displayed at the bottom inside a black colour box in in the Ballerina website. The output file for a particular `.bal` file should have the same name as the `.bal` file but with the `.out` extension.
     - `_test.bal` - Contains the test to validate the output of the BBE during the build time. 
 
@@ -65,24 +65,16 @@ The below is a list of guidelines that must be followed when updating and adding
         keywords: ballerina, ballerina by example, bbe, hello world main function
         
 
-6. Break the `.description` file content into paragraphs when necessary and use `<br/>` tags to separate them. New lines in the content do not get translated into new lines in the final rendering.
+6. Write the `.description` file content in general markdown syntax.
 
-7. As a best practice, use the following format as a common pattern in the `.out` files and customize only when necessary (e.g., when it is needed to add more command line args etc).
+7. As a best practice, add the `bal` command and the corresponding output as a common pattern in the `.out` files.
 
     For an example with main:
 
     ```bash
-    # To run this sample, navigate to the directory that contains the
-    # `.bal` file and issue the `bal run` command.
-    bal run <sample_file_name>.bal
-    ```
-
-    For an example with a service:
-
-    ```bash
-    # To start the service, navigate to the directory that contains the
-    # `.bal` file and issue the `bal run` command.
-    bal run hello_world_service.bal
+    $ bal grpc --input grpc_bidirectional_streaming.proto  --output stubs
+    Successfully extracted the library files.
+    Successfully generated the Ballerina file.
     ```
 
 8. Service examples demonstrating client-server scenarios have a `.bal` file only for the server and two different output files. That is, one to display the server output (`.server.out` file) and the other (`.client.out` file) to display the cURL command and the output. These two separate output files can be introduced with `.server` and `.client` suffixed to the file names. 
@@ -99,7 +91,7 @@ The below is a list of guidelines that must be followed when updating and adding
 
     >**Note:** The `publisher.bal` file and its `publisher.out` file will be displayed first on the website (before the subscriber files).
 
-10. Currently, you can add `.proto`,`.conf`, and `.toml` files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
+10. You can add `.proto`,`.conf`, and `.toml` files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
 
 >**Note:** The `.proto` files will be displayed first on the website. The `.conf` and `.toml` files will be displayed just before the last `.out` file.
 
@@ -127,33 +119,13 @@ The below is a list of guidelines that must be followed when updating and adding
 
 18. As a practice, use `ballerina/io` methods in main examples and `ballerina/log` methods in the examples with services. Do not use both `io:println` and `log:printInfo` in the same sample.
 
-19. Keep the length of the code lines in BBEs to a maximum character count of 80 per line in BAL files. Else, they get wrapped and you get horizontal scroll bars in the code view in the website reducing the readibility.
+19. Keep the length of the code lines in BBEs to a maximum character count of 100 per line in BAL files. Else, they get wrapped and you get horizontal scroll bars in the code view in the website reducing the readibility.
 
     <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/max-char-count.png" alt="Max character count" width="520" height="70">
 
-20. Add comments to the code blocks as much as possible with “//” as they are used as a mechanism to describe the code. They will be displayed in the RHS section in the Ballerina website. 
+20. Add comments in the BAL files as much as possible with “//” as they are used as a mechanism to describe the code.
 
-    For example, if a code comment is added in the BAL file of the BBE as follows,
-
-    ![Code comment in BAL file](https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/bal-file-comment.png)
-
-    it will be displayed in the Ballerina website as follows.
-
-    ![Comment in the BBE](https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/bbe-comment.png)
-
-21. Since comments are displayed in the RHS in the website, they should be valid sentences (i.e. start with an upper case letter and end with a full stop etc.)
-
-22. Try to keep the code-level comments short. If there are multiline large comments, the final website view would not be nice in which there will be large gaps between code lines to accommodate the comments in the right side of the code panel. 
-
-23. A comment applies to the subsequent lines in the file until another comment or an empty line is found. Use comments/new lines appropriately to ensure that it applies only to the relevant lines.
-
-24. No restriction is applicable for the maximum character count in comment lines as they will go to RHS side and get wrapped automatically. However, since users can refer to the code in GitHub, it is better if we can have the same char limit as the code lines (i.e., 80) as it increases the readability of the code file.
-
-    For example, comments are significantly longer than the code line in the image below, which is not readable. 
-
-    ![Length of comments](https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/comments-length.png)
-
-25. After any update to a BBE is done or a new BBE is added, please add Anjana Fernando (lafernando) and Praneesha as reviewers.
+21. The comments should be valid sentences (i.e. start with an upper case letter and end with a full stop etc.), and try to keep the code-level comments short. 
 
 ## Running Ballerina By Examples
 
