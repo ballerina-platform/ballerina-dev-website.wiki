@@ -6,13 +6,13 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 2. Create realistic examples whenever possible. Make sure the example, which explains some features shows a practical scenario when it can be used. However, sometimes, it may not be possible to create a small-enough practical scenario. It will be required to use your judgment to decide that. 
 
+3. All titles should be in sentence case (i.e., only the first letter of the title should be in uppercase).
+
 ## Creation guidelines
 
-3. Each new BBE should have its own directory named after it. The directory name should be in all lowercase letters. Use hyphens (`-`) in the directory names (e.g., `hello-world`) and underscores (`_`) in the file names (e.g., `hello_world.bal`).
+1. Each new BBE should have its own directory named after it. The directory name should be in all lowercase letters. Use hyphens (`-`) in the directory names (e.g., `hello-world`) and underscores (`_`) in the file names (e.g., `hello_world.bal`).
 
->**Note:** All titles should be in sentence case (i.e., only the first letter of the title should be in uppercase).
-
-4. If a new example is added/deleted, update the `index.json` file as well.
+2. If a new example is added/deleted, update the `index.json` file as well.
 
     >**Info:** Individual BBEs can be configured to disable the playground link generation and to override the default GitHub edit URL by setting the `disablePlayground` and `githubLink` properties accordignly in the `index.json` file. 
 
@@ -34,7 +34,7 @@ Below is a list of guidelines that must be followed when updating and adding new
     }
     ```
 
-5. Each new example should contain at least the following files.
+3. Each new example should contain at least the following files.
 
     - `.bal` - sample code to display on the Ballerina website.
     - `.md` - sample content displayed in each example on the Ballerina website. The name should be the same as the name of the directory with hyphens replaced by underscores.
