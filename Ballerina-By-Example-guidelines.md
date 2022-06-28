@@ -6,10 +6,6 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 2. Create realistic examples whenever possible. Make sure the example, which explains some features shows a practical scenario when it can be used. However, sometimes, it may not be possible to create a small-enough practical scenario. It will be required to use your judgment to decide that. 
 
-3. All titles should be in sentence case (i.e., only the first letter of the title should be in uppercase).
-
-3. All keywords and any other word, which needs to be highlighted should be used with backquotes (e.g.,  `xml`).  Do not use a single quote as it will not get highlighted on the Ballerina website. 
-
 ## Creation guidelines
 
 1. Each new BBE should have its own directory named after it. The directory name should be in all lowercase letters. Use hyphens (`-`) in the directory names (e.g., `hello-world`) and underscores (`_`) in the file names (e.g., `hello_world.bal`).
@@ -71,6 +67,10 @@ Below is a list of guidelines that must be followed when updating and adding new
 ## Content-related guidelines
 
 1. Write the `.description` file content in general markdown syntax.
+
+2. All titles should be in sentence case (i.e., only the first letter of the title should be in uppercase).
+
+3. All keywords and any other word, which needs to be highlighted should be used with backquotes (e.g.,  `xml`).  Do not use a single quote as it will not get highlighted on the Ballerina website. 
 
 ## Output-related guidelines   
 
