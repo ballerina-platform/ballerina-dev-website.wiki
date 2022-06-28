@@ -19,10 +19,10 @@ Below is the directory structure of a BBE directory (in the `ballerina-distribut
 ```bash
 /examples
 |--- bbe-url
-|&nbsp;&nbsp;&nbsp;&nbsp;|--- bal_file(s)
-|&nbsp;&nbsp;&nbsp;&nbsp;|--- out_file(s)
-|&nbsp;&nbsp;&nbsp;&nbsp;|--- metatags_file
-|&nbsp;&nbsp;&nbsp;&nbsp;|--- **md_file**
+|<&nbsp;&nbsp;&nbsp;&nbsp;>|--- bal_file(s)
+|<&nbsp;&nbsp;&nbsp;&nbsp;>|--- out_file(s)
+|<&nbsp;&nbsp;&nbsp;&nbsp;>|--- metatags_file
+|<&nbsp;&nbsp;&nbsp;&nbsp;>|--- **md_file**
 ```
 
 The above files can be described as follows.
