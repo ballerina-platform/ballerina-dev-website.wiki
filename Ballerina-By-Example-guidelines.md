@@ -84,10 +84,10 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 As a best practice, add the `bal` command and the corresponding output as a common pattern in the `.out` files.
 
-    For an example with main:
+For an example with main:
 
-    ```bash
-    $ bal grpc --input grpc_bidirectional_streaming.proto  --output stubs
-    Successfully extracted the library files.
-    Successfully generated the Ballerina file.
-    ```
+```bash
+$ bal grpc --input grpc_bidirectional_streaming.proto  --output stubs
+Successfully extracted the library files.
+Successfully generated the Ballerina file.
+```
