@@ -14,7 +14,7 @@ The BBE sources can be found in the `<ballerina-distribution-repo>/examples/` di
 
 Below is the directory structure of a BBE directory (in the `ballerina-distribution` repo) in a `tree format`.
 
->**Note:** A maximum character limit of 100 applies to all BAL files of the BBEs. Also, you can remove the extra line breaks added in the code comments of the BAL files that were used to render the RHS comments correctly in the previous design.
+>**Info:** In addition to this basic structure, you can add `.proto`,`.conf`, and `.toml` etc. files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
 
 > /examples
 >
@@ -37,11 +37,7 @@ The above files can be described as follows.
    For example,
 
    <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/bbe-folder-structure.png" alt="BBE folder structure" width="250" height="150">
-- `.metatags` - Contains the meta description and keywords to build SEO in the webpage. The description should be 50-160 characters long, and there should be 3-5 keywords that are comma-separated.
-    
-    For example, see the  [Hello World BBE .metatags file](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags). 
-
->**Info:** You can add `.proto`,`.conf`, and `.toml` etc. files also to be displayed on the website. For example, see the [GRPC Bidirectional Streaming BBE](https://ballerina.io/learn/by-example/grpc-bidirectional-streaming.html).
+- `.metatags` - Contains the meta description and keywords to build SEO in the webpage. The description should be 50-160 characters long, and there should be 3-5 keywords that are comma-separated. For example, see the  [Hello World BBE .metatags file](https://github.com/ballerina-platform/ballerina-distribution/blob/master/examples/hello-world/hello_world.metatags). 
 
 ## Create the markdown file
 
