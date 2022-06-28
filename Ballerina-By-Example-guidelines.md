@@ -38,7 +38,7 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 5. Service examples demonstrating client-server scenarios have a `.bal` file only for the server and two different output files. That is, one to display the server output (`.server.out` file) and the other (`.client.out` file) to display the cURL command and the output. These two separate output files can be introduced with `.server` and `.client` suffixed to the file names. 
 
-    For example, see the  `hello_world_service.server.out` and `hello_world_service.client.out` files below of the [Hello world service BBE](https://github.com/ballerina-platform/ballerina-distribution/tree/master/examples/hello-world-service).
+    For example, see the  `hello_world_service.server.out` and `hello_world_service.client.out` files below of the [`Hello world service`] (https://github.com/ballerina-platform/ballerina-distribution/tree/master/examples/hello-world-service) BBE.
 
 6. Unless it is really required, it is not encouraged to have multiple BAL files in the same sample. In that case, each BAL file can have its own name and the `.out` file should match the name of the `.bal` file. For example,
 
