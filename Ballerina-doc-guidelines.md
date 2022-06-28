@@ -1,8 +1,8 @@
-- [Ballerina Documentation Components](#ballerina-documentation-components)
-- [Ballerina By Examples Guidelines](#ballerina-by-examples-guidelines)
-- [Ballerina API Documentation Guidelines](#ballerina-api-documentation-guidelines)
+- [Ballerina documentation components](#ballerina-documentation-components)
+- [Ballerina By Examples guidelines](#ballerina-by-examples-guidelines)
+- [Ballerina API documentation guidelines](#ballerina-api-documentation-guidelines)
 
-## Ballerina Documentation Components
+## Ballerina documentation components
 
 Ballerina language documentation consists of the main components below.
 
@@ -14,7 +14,7 @@ Therefore, the combination of the Ballerina By Examples, User Guide, and API Doc
 
 The below is a list of guidelines that must be followed when updating and adding new BBEs and API Docs.
 
-## Ballerina By Examples Guidelines
+## Ballerina By Examples guidelines
 
 1. Make the BBEs small, simple, and straight forward. Do not create examples with large lines of code. Otherwise, it will require to scroll through a large example to understand the use case. 
 
@@ -127,7 +127,7 @@ The below is a list of guidelines that must be followed when updating and adding
 
 21. The comments should be valid sentences (i.e. start with an upper case letter and end with a full stop etc.), and try to keep the code-level comments short. 
 
-## Running Ballerina By Examples
+## Run Ballerina By Examples
 
 After writing a Ballerina By Example, you can also run it to test and verify if the output is accurate. Follow the instuctions below to do this.
 
@@ -164,7 +164,7 @@ After writing a Ballerina By Example, you can also run it to test and verify if 
 
  8. Navigate to the Ballerina By Examples in the dev website built locally and test the BBE updates you did.
 
-## Ballerina API Documentation Guidelines
+## Ballerina API documentation guidelines
 
 1. Study the basics and best practices in writing API doc comments. For information, go to [Documenting Ballerina Code](https://ballerina.io/learn/documenting-ballerina-code/).
 
