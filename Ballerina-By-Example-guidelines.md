@@ -42,7 +42,7 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 6. Unless it is really required, it is not encouraged to have multiple BAL files in the same sample. In that case, each BAL file can have its own name and the `.out` file should match the name of the `.bal` file. For example,
 
-    <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/mulitple-bal-files.png" alt="A service example" width="350" height="150">
+    <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/multiple-bal-files.png" alt="A service example" width="350" height="150">
 
 ## Ballerina code related guidelines
 
