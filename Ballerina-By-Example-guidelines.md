@@ -72,7 +72,7 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 ## Content-related guidelines
 
-1. Write the `.description` file content in general markdown syntax.
+1. Write BBE content in general markdown syntax in the [MD file](https://github.com/ballerina-platform/ballerina-dev-website/wiki/Create-Ballerina-By-Examples#create-the-markdown-file).
 
 2. All titles should be in sentence case (i.e., only the first letter of the title should be in uppercase).
 
