@@ -82,7 +82,7 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 ## Output-related guidelines   
 
-As a best practice, add the `bal` command and the corresponding output as a common pattern in the `.out` files. For example,
+As a best practice, add the `bal` command and the corresponding output by truncating it as follows as a common pattern in the `.out` files. For example,
 
 ```bash
 $ bal grpc --input grpc_bidirectional_streaming.proto  --output stubs
