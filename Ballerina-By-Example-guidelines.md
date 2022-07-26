@@ -82,7 +82,7 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 6. The BBE generation script reads and converts the content of the Markdown file line by line. However, in the case of a Markdown code block spanned across multiple lines, it reads it as a whole. Also, it ignores any empty lines in the Markdown file.
 
-7. To add a new line in the rendered BBE content, adding a new line in the usual Markdown format will be sufficient. If a line exceeds the character limit of the BBEs body section, the remaining text of the line will be shifted to a new line with the spacing of text in a paragraph than a usual new line.
+7. To add a new line in the rendered BBE content, adding a new line in the usual Markdown format will be sufficient. If a line exceeds the character limit of the BBEs body section, the remaining text of the line will be shifted to a new line with the spacing of text in a paragraph.
 
 ## Output-related guidelines   
 
