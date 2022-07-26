@@ -78,6 +78,8 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 4. The files will be displayed on the website in the order in which you include them in the markdown file.
 
+5. Empty lines will be ignored when content is rendered and new lines will be rendered with the spacing specified for them.
+
 ## Output-related guidelines   
 
 As a best practice, add the `bal` command and the corresponding output by truncating it as a common pattern in the `.out` files. For example,
