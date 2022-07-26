@@ -54,21 +54,19 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 4. Format the Ballerina source using an IDE Plugin. 
 
-5. Remove the extra line breaks added in the code comments of the BAL files that were used to render the RHS comments correctly in the previous design.
+5. Do not set (too many or any) optional properties (e.g., JDBC connection pooling props). Users will figure it out with code assistance or with additional documentation as those will be covered in Learn guides. Also, all the possible options will be covered in the API docs.
 
-6. Do not set (too many or any) optional properties (e.g., JDBC connection pooling props). Users will figure it out with code assistance or with additional documentation as those will be covered in Learn guides. Also, all the possible options will be covered in the API docs.
+6. Simplify error handling. Use `check` whenever possible. These examples do not need to show all possible error-handling situations. These possibilities can be shown in the actual error-handling BBEs.
 
-7. Simplify error handling. Use `check` whenever possible. These examples do not need to show all possible error-handling situations. These possibilities can be shown in the actual error-handling BBEs.
+7. As a practice, use `ballerina/io` methods in main examples and `ballerina/log` methods in the examples with services. Do not use both `io:println` and `log:printInfo` in the same sample.
 
-8. As a practice, use `ballerina/io` methods in main examples and `ballerina/log` methods in the examples with services. Do not use both `io:println` and `log:printInfo` in the same sample.
-
-9. Keep the length of the code lines in BAL files to a maximum character count of 100 per line. Else, they get wrapped and you get horizontal scroll bars in the code view in the website reducing the readability.
+8. Keep the length of the code lines in BAL files to a maximum character count of 100 per line. Else, they get wrapped and you get horizontal scroll bars in the code view in the website reducing the readability.
 
     <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/max-char-count.png" alt="Max character count" width="520" height="70">
 
-10. Add comments in the BAL files as much as possible with “//” as they are used as a mechanism to describe the code.
+9. Add comments in the BAL files as much as possible with “//” as they are used as a mechanism to describe the code.
 
-11. The comments should be valid sentences (i.e. start with an upper case letter and end with a full stop etc.), and try to keep the code-level comments short. 
+10. The comments should be valid sentences (i.e. start with an upper case letter and end with a full stop etc.), and try to keep the code-level comments short. 
 
 ## Content-related guidelines
 
