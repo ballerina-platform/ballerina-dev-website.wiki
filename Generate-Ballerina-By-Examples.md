@@ -11,7 +11,7 @@ A script is used to take the source of the Ballerina By Examples (BBEs) from the
    >**Note:** The scripts can be found in the [`bbe-generation-v2` branch](https://github.com/ballerina-platform/ballerina-dev-website/tree/bbe-generation-v2/.github/scripts/bbe).
 
 ```bash
-cd ./.github/scripts/bbe
+cd .github/scripts/bbe
 ```
 
 3. Install the dependencies.
@@ -30,22 +30,22 @@ cd ../../..
 
 You can do either of the below.
 
-1. Delete all the HTML files located in the `./learn/by-examples` directory excluding the `404.html` and `index.html` files by executing the command below.
+1. Delete all the HTML files located in the `learn/by-examples` directory excluding the `404.html` and `index.html` files by executing the command below.
 
 ```bash
-find ./learn/by-example -type f \( -name "*.html" ! -name "404.html" ! -name "index.html" \) -delete
+find learn/by-example -type f \( -name "*.html" ! -name "404.html" ! -name "index.html" \) -delete
 ```
 
-2. Delete only the BBEs that you want to update from the `./learn/by-examples` directory.
+2. Delete only the BBEs that you want to update from the `learn/by-examples` directory.
 
 ## Run the script
 
-The `markdownConverter.js` script is used to convert the BBE content written in markdown to HTML.
+The `convertMarkdown.js` script is used to convert the BBE content written in markdown to HTML.
 
 <table>
     <tr>
         <td><b>Location from root of the website repo</b></td>
-        <td><code>./.github/scripts/bbe/markdownConverter.js</code></td>
+        <td><code>.github/scripts/bbe/convertMarkdown.js</code></td>
     </tr>
     <tr>
         <td><b>Inputs</b></td>
@@ -63,20 +63,34 @@ The `markdownConverter.js` script is used to convert the BBE content written in 
 From the root of the `ballerina-dev-website` repository, run the script using Node.js.
 
 ```bash
-node ./.github/scripts/bbe/markdownConverter.js <relative_path_to_examples> <relative_path_for_output_HTMLs>
+node .github/scripts/bbe/convertMarkdown.js <relative_path_to_examples> <relative_path_for_output_HTMLs>
 ```
 
 By default, the arguments of the above command will have the values below.
-- `<relative_path_to_examples>` = `“./examples”`
-- `<relative_path_for_output_HTMLs>` = `“./learn/by-example”`
+- `<relative_path_to_examples>` = `“examples”`
+- `<relative_path_for_output_HTMLs>` = `“learn/by-example”`
 
 An example command would be as follows.
 
 ```bash
-node ./.github/scripts/bbe/markdownConverter.js "../ballerina-distribution/examples" "./learn/by-example"
+node .github/scripts/bbe/convertMarkdown.js "../ballerina-distribution/examples" "learn/by-example"
 ```
 
    >**Note:** Generated output BBE HTML files will be saved in the specified directory.
+
+## Generate the BBE navigation content
+
+Execute the command below to generate the YAML file with the BBE navigation content.
+
+```bash
+node .github/scripts/bbe/generateNav.js <relative_path_to_examples> <relative_path_to_data_directory>
+```
+
+An example command would be as follows.
+
+```bash
+node .github/scripts/bbe/generateNav.js "examples" "\_data"
+```
 
 ## Verify on the Ballerina website
 
