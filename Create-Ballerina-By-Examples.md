@@ -60,6 +60,6 @@ In the BBE folder (`./examples/<bbe-url>`), if a markdown file doesn’t exist, 
 
 ## Generate the HTML BBE pages from the markdown files
 
-The `markdownConverter.js` script located at `<ballerina-dev-website-repo>/.github/scripts/bbe` is used to generate the HTML BBE pages using the markdown files.
+The `convertMarkdown.js` script located at `<ballerina-dev-website-repo>/.github/scripts/bbe` is used to generate the HTML BBE pages using the markdown files.
 
 >**Info:** For more details on the markdown converter script, see [Generate Ballerina By Examples](https://github.com/ballerina-platform/ballerina-dev-website/wiki/Generate-Ballerina-By-Examples).
