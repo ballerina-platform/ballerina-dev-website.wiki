@@ -95,3 +95,21 @@ node .github/scripts/bbe/generateNav.js "examples" "\_data"
 ## Verify on the Ballerina website
 
 Deploy the generated HTML files on the Ballerina website by replacing the `<ballerina-dev-website>/learn/by-example` directory and [verify your changes locally](https://github.com/ballerina-platform/ballerina-dev-website/blob/dev/README.md).
+
+## Use the automated generation script
+
+This script is used to automate the process of generating the BBEs for the `Next.js`-based website. All the changes made in the BBEs would be saved locally in the `swan-lake/by-example` directory.
+
+>**Note:** This script clones the `ballerina-distribution` repository locally.
+
+Before running the script, install the dependencies from the root of the project via the command below.
+
+```bash
+npm install
+```
+
+Execute the command below to run the `generateBBEs.js` script.
+
+```bash
+node .github/scripts/bbe/generateBBEs.js;
+```
