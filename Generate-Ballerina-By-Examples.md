@@ -98,7 +98,7 @@ Deploy the generated HTML files on the Ballerina website by replacing the `<ball
 
 ## Use the automated generation script
 
-This script is used to automate the process of generating the BBEs for the `Next.js`-based website. All the changes made in the BBEs would be saved locally in the `swan-lake/by-example` directory.
+This script is used to automate the above manual process of generating the BBEs for the `Next.js`-based website. All the changes made in the BBEs would be saved locally in the `swan-lake/by-example` directory.
 
 >**Note:** This script clones the `ballerina-distribution` repository locally.
 
