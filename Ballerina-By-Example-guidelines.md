@@ -60,13 +60,9 @@ Below is a list of guidelines that must be followed when updating and adding new
 
 7. As a practice, use `ballerina/io` methods in main examples and `ballerina/log` methods in the examples with services. Do not use both `io:println` and `log:printInfo` in the same sample.
 
-8. Keep the length of the code lines and code comments in BAL files to a maximum character count of 100 per line. Else, they get wrapped and you get horizontal scroll bars in the code view in the website reducing the readability.
+8. Add comments in the BAL files as much as possible with “//” as they are used as a mechanism to describe the code.
 
-    <img src="https://github.com/ballerina-platform/ballerina-dev-website/blob/master/img/max-char-count.png" alt="Max character count" width="520" height="70">
-
-9. Add comments in the BAL files as much as possible with “//” as they are used as a mechanism to describe the code.
-
-10. The comments should be valid sentences (i.e. start with an upper case letter and end with a full stop etc.), and try to keep the code-level comments short. 
+9. The comments should be valid sentences (i.e. start with an upper case letter and end with a full stop etc.), and try to keep the code-level comments short. 
 
 ## Content-related guidelines
 
